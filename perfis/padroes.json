@@ -1,0 +1,28 @@
+{
+  "gestos": {
+    "navegar": "palma",
+    "desenhar": "pinca",
+    "limpar": "punho",
+    "apontar": "indicador"
+  },
+  "perfis": {
+    "interno": [
+      "right",
+      "left"
+    ],
+    "powerpoint": [
+      "right",
+      "left"
+    ],
+    "navegador": [
+      "right",
+      "left"
+    ],
+    "pdf": [
+      "pagedown",
+      "pageup"
+    ]
+  },
+  "deslocamento": 0.3,
+  "repouso_ms": 250
+}
